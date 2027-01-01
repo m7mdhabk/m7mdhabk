@@ -7,22 +7,24 @@
   <a href="mailto:contact@mhmdroshdy.tech">Email</a>
 </p>
 
-I'm **Mohamed Roshdy**, a full-stack developer based in Egypt and an Artificial Intelligence student at Horus University. I build web apps with React and TypeScript. I pay particular attention to how a page works on a phone, on a slow connection, and when the reading direction changes. I’m also studying cybersecurity, with a focus on web application security.
+I'm **Mohamed Roshdy**, a full-stack developer based in Egypt. I study Artificial Intelligence at Horus University and build web applications with React and TypeScript. My main interests are web performance, Arabic interfaces, and application security.
 
-## Selected projects
+## Selected work
 
-### [Bilingual portfolio](https://github.com/m7mdhabk/portfolio) &nbsp; · &nbsp; [Live site ↗](https://www.mhmdroshdy.tech/)
+### [Bilingual portfolio](https://github.com/m7mdhabk/portfolio)
 
-I gave English and Arabic their own URLs so visitors can share a page in their preferred language. The server renders the correct reading direction from the first frame. The contact form saves inquiries in Supabase and sends me an email through Resend.
+Open the [English homepage](https://www.mhmdroshdy.tech/) and [its Arabic counterpart](https://www.mhmdroshdy.tech/ar). Each has a shareable URL, and the server sets the reading direction before the page appears.
 
-`React` `TypeScript` `TanStack Start` `Tailwind CSS` `Supabase` `Vercel`
+I also built the contact form to save each inquiry before sending an email notification. If the connection drops, retrying the same message keeps its original request ID to prevent duplicates.
+
+`React` `TypeScript` `TanStack Start` `Tailwind CSS` `Supabase` `Resend`
 
 ### [AUREL · Automotive marketplace](https://github.com/m7mdhabk/Aural)
 
-I worked with a team to build a front-end prototype where visitors can compare cars and request a rental or purchase. You can switch between buyer and owner accounts in the same browser to follow a request from submission to approval.
+My team and I built a front-end prototype for comparing cars and managing rental and purchase requests. To try both sides of a transaction, submit a request as a buyer, then switch to the owner's account in the same browser to review it.
 
-`JavaScript` `HTML` `CSS` `LocalStorage`
+`JavaScript` `HTML` `CSS` `localStorage`
 
-## Work with me
+## Get in touch
 
-I'm open to **freelance projects and internships**. [Tell me about your project](https://www.mhmdroshdy.tech/#contact) or email [contact@mhmdroshdy.tech](mailto:contact@mhmdroshdy.tech). You can write in English or Arabic.
+I'm open to **freelance projects and internships**. Send me a [project brief](https://www.mhmdroshdy.tech/#contact) or email [contact@mhmdroshdy.tech](mailto:contact@mhmdroshdy.tech) in English or Arabic.

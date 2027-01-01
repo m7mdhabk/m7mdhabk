@@ -2,7 +2,6 @@
   <title id="title">Mohamed Roshdy · Full-Stack Developer · Think. Code. Innovate.</title>
   <defs>
     <linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#080f1b"/><stop offset="1" stop-color="#0b2337"/></linearGradient>
-    <linearGradient id="ink" x2=".6" y2="1"><stop stop-color="#8ef8ff"/><stop offset="1" stop-color="#2a9dfa"/></linearGradient>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#4b92b4" opacity=".36"/></pattern>
   </defs>
   <rect width="1080" height="260" rx="20" fill="url(#sky)"/>
@@ -15,9 +14,20 @@
   <g transform="translate(865 130)" fill="none">
     <ellipse rx="175" ry="61" transform="rotate(-23)" stroke="#3c9fcb" opacity=".6"/>
     <circle r="105" stroke="#256282" stroke-dasharray="3 8"/>
-    <circle r="89" fill="#081525" stroke="url(#ink)" stroke-width="2"/>
-    <path d="M-60 29L-48 -27L-26 4L8 -27L-4 29" stroke="#f4fbff" stroke-width="12" stroke-linejoin="round"/>
-    <path d="M19 -27H62L18 31" stroke="url(#ink)" stroke-width="13" stroke-linejoin="round"/>
+    <g transform="translate(-90 -90) scale(0.401785714)">
+<defs>
+ <linearGradient id="silver" x2=".28" y2="1"><stop offset=".26" stop-color="#fff"/><stop offset="1" stop-color="#b5c7e5"/></linearGradient>
+ <linearGradient id="blue" x2=".24" y2="1"><stop stop-color="#52faff"/><stop offset=".54" stop-color="#00bbff"/><stop offset="1" stop-color="#126bff"/></linearGradient>
+</defs>
+<circle cx="224" cy="224" r="224" fill="#030b1b"/>
+<circle cx="224" cy="224" r="208" fill="none" stroke="url(#blue)" stroke-width="10"/>
+<g transform="translate(-2 9) scale(1.06)">
+<path fill="url(#blue)" d="M211 143C284 96 368 76 374 119Q380 156 293 208L301 188C383 120 337 86 211 143ZM94 195C-2 286 161 257 258 187C122 303 17 281 58 226Q69 210 94 195Z"/>
+<path fill="url(#silver)" d="M102 132L185 184L258 140H319V164L296 187H260L285 166H263L184 215L135 181V232L102 246Z"/>
+<path fill="url(#blue)" d="M260 187H296L258 284L219 310L258 212Q235 229 195 243Q229 218 260 187Z"/>
+<path d="M315 226L292 242L315 258M343 217L323 269M352 226L375 242L352 258" fill="none" stroke="url(#blue)" stroke-width="11"/>
+</g>
+    </g>
     <circle cx="161" cy="-68" r="5" fill="#69edff"/>
   </g>
 </svg>
